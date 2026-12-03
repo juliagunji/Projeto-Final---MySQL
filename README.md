@@ -15,5 +15,5 @@
 4. Executar '04_dql_consultas.sql' para visualizar os relatórios analíticos.
 
 ## Justificativa dos Índices Criados
-- 'idx_evento_status': criado nas colunas '(data_hora_inicio_evento)' da tabela 'evento' para 
-- 'idx_pedido_cliente': criado na coluna '(id_cliente)' da tabela 'pedido' para 
+- 'idx_evento_status': criado nas colunas '(data_hora_inicio_evento)' da tabela 'evento' para acelerar buscas de eventos por período e status.
+- 'idx_pedido_cliente': criado na coluna '(id_cliente)' da tabela 'pedido' para otimizar o histórico de compras do participante.
